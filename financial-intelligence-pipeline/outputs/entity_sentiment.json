@@ -1,0 +1,10 @@
+[
+  {
+    "entity_id": "imf",
+    "canonical_name": "IMF",
+    "sentiment": "neutral",
+    "sentiment_score": 0,
+    "confidence": 0.7,
+    "evidence": []
+  }
+]

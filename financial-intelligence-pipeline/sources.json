@@ -1,0 +1,7 @@
+{
+    "sources": [
+        "https://finance.yahoo.com/markets/",
+        "https://www.reuters.com/markets/",
+        "https://www.imf.org/en/News"
+    ]
+}

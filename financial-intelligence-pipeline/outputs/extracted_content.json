@@ -1,0 +1,66 @@
+[
+  {
+    "content_id": "9aa512ab-f55d-4c11-9555-f70d4789a791",
+    "source_url": "https://finance.yahoo.com/markets/",
+    "source_name": "finance.yahoo.com",
+    "content_type": "article",
+    "title": "No Title",
+    "body": "",
+    "published_at": null,
+    "extracted_at": "2026-04-30T13:43:05.196786",
+    "numerical_data": []
+  },
+  {
+    "content_id": "2eed3fbc-39dc-4475-b5c5-58d90ce04177",
+    "source_url": "https://www.reuters.com/markets/",
+    "source_name": "www.reuters.com",
+    "content_type": "article",
+    "title": "reuters.com",
+    "body": "Please enable JS and disable any ad blocker",
+    "published_at": null,
+    "extracted_at": "2026-04-30T13:43:05.197888",
+    "numerical_data": []
+  },
+  {
+    "content_id": "0a07ac25-6c7f-4e38-a5df-328b626cb893",
+    "source_url": "https://www.imf.org/en/News",
+    "source_name": "www.imf.org",
+    "content_type": "article",
+    "title": "IMF News",
+    "body": "Rising defense spending requires difficult fiscal choices to avoid raising vulnerabilities, while post-war recovery hinges on policies to reduce uncertainty Ahead of the 2026 Annual Meetings Kristalina Georgieva delivers a Curtain Raiser speech on the outlook for the global economy and policy priorities. The 2026 Spring Meetings will be held from Monday, April 13, through Saturday, April 18, at the IMF and World Bank in Washington, DC. The IMF Press Center is a password-protected site for working journalists. The IMF Press Center is a password-protected site for working journalists. Sign up to receive free e-mail notices when new series and/or country items are posted on the IMF website. \nThe Heads of the International Energy Agency, International Monetary Fund, and World Bank Group met today as part of the coordination group they established in early April to maximize their institutions\u2019 response to the energy and economic impacts of the war in the Middle East.\nRead More\n \nThe Heads of the International Monetary Fund (IMF), the World Bank Group (WBG) and the World Food Programme (WFP) met to discuss the global economic and food security impacts of the war in the Middle East.\nRead More\n \u00a0 \nWe are closely monitoring developments in the Middle East. So far, we have observed disruptions to trade and economic activity, surges in energy prices, and volatility in financial markets.\nRead More\n Strengthening innovation could help boost productivity growth by 40 percent, equal to adding the output of the country\u2019s fourth-largest state economy Knocking down internal trade barriers could boost output in Canada by 7 perc Prudent fiscal policy, vigilant financial oversight, and deeper labor and investment reforms can keep Saudi Arabia\u2019s transformation on track \n\n @ International Monetary Fund. All rights reserved.",
+    "published_at": null,
+    "extracted_at": "2026-04-30T13:43:05.227212",
+    "numerical_data": [
+      {
+        "label": "number",
+        "value": "2026",
+        "unit": "%",
+        "source_span": "2026"
+      },
+      {
+        "label": "number",
+        "value": "2026",
+        "unit": "%",
+        "source_span": "2026"
+      },
+      {
+        "label": "number",
+        "value": "13",
+        "unit": "%",
+        "source_span": "13"
+      },
+      {
+        "label": "number",
+        "value": "18",
+        "unit": "%",
+        "source_span": "18"
+      },
+      {
+        "label": "number",
+        "value": "40",
+        "unit": "%",
+        "source_span": "40"
+      }
+    ]
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "entity_id": "imf",
+    "canonical_name": "IMF",
+    "entity_type": "central_bank",
+    "aliases": [
+      "IMF"
+    ],
+    "source_mentions": [
+      {
+        "content_id": "0a07ac25-6c7f-4e38-a5df-328b626cb893",
+        "source_url": "https://www.imf.org/en/News",
+        "mention_text": "IMF",
+        "source_span": "IMF"
+      }
+    ],
+    "resolution_confidence": 0.7
+  }
+]
